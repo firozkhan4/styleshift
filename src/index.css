@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #3B82F6;
+  --color-accent: #EC4899;
+
+  /* Animations */
+  --animate-slideIn: slideIn 0.3s ease-out;
+  --animate-fadeIn: fadeIn 0.3s ease-out;
+}
+
+/* Keyframes */
+@keyframes slideIn {
+  from {
+    transform: translateX(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
